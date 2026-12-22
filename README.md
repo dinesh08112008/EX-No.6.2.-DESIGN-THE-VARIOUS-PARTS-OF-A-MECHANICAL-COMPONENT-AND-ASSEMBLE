@@ -1,3 +1,4 @@
+<img width="855" height="737" alt="Screenshot 2026-12-22 124534" src="https://github.com/user-attachments/assets/de2e2958-29d3-4413-bd55-8b25cc1df477" />
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 ## DATE:
 
@@ -48,6 +49,9 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="855" height="737" alt="Screenshot 2026-12-22 124534" src="https://github.com/user-attachments/assets/ea6482f4-edc2-45b2-afd8-90211389360d" />
+<img width="955" height="670" alt="Screenshot 2026-12-22 124624" src="https://github.com/user-attachments/assets/7dbc644a-36ae-4ba7-9137-9e35ce704b92" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
